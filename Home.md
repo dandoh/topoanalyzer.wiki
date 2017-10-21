@@ -2,5 +2,5 @@
 ## Content
 * Introduction
 * Installing
-* Getting Started
+* Project structure
 * Extension
