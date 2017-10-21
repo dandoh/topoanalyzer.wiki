@@ -7,6 +7,7 @@ List of packages:
 * `networkexp`: Contains simulation analyzer
 * `topo`: Contains non-simulation analyzer
 * `config`: Some constants of network
+* `common`: Some utilities (`StdIn`, `StdOut`) and useful data structure (`Queue`, `Tuple`, `RandomSet`)
 * `custom`: The custom topos and their routing algorithm are placed here
 
 ### UML
